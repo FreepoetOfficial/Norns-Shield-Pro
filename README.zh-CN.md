@@ -8,6 +8,13 @@ Freepoet 的 Norns Shield Pro 硬件资料仓库。项目基于原版 Norns Shie
 
 *各模型分别居中并缩放展示，不代表装配关系，也不是成品照片。[设计图库](docs/GALLERY.md)中还提供面板及原理图预览。除本中文 README 外，公开说明文档使用英文。*
 
+## 购买
+
+FREEPOET 官方商店有售：
+
+- [Norns Shield Pro](https://freepoet.co.uk/products/norns-xl-pro)
+- [Norns Shield Pro 支架](https://freepoet.co.uk/products/norns-shield-xl-pro-stand)
+
 ## 当前状态
 
 仓库提供的是一套硬件资料快照，包括生产导出文件、原理图 PDF、物料清单和外壳文件。尚未包含可编辑的 PCB/原理图工程或固件。

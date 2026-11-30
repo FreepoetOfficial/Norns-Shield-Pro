@@ -8,6 +8,13 @@ Hardware files for Freepoet's Norns Shield Pro, a project based on the original 
 
 *Individual mesh previews, independently centered and scaled. These are not an assembly diagram or photographs of a finished instrument. See the [gallery](docs/GALLERY.md) for panel and schematic previews.*
 
+## Where to buy
+
+Available from the FREEPOET store:
+
+- [Norns Shield Pro](https://freepoet.co.uk/products/norns-xl-pro)
+- [Norns Shield Pro Stand](https://freepoet.co.uk/products/norns-shield-xl-pro-stand)
+
 ## Project status
 
 This repository contains a hardware documentation snapshot: manufacturing exports, a schematic PDF, a bill of materials, and enclosure files. It does not include editable PCB/schematic source projects or firmware.
