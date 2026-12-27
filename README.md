@@ -28,7 +28,7 @@ The original project description identifies noise reduction as a design goal. No
 | File | Contents | Use |
 | --- | --- | --- |
 | [BOM.xlsx](BOM.xlsx) | Original parts list, including electronics and mechanical/accessory items | Look up components, quantities, and footprints |
-| [BOM.csv](docs/BOM.csv) | Text copy of the original workbook's populated rows | Browse and search the BOM on GitHub; original values are preserved |
+| [BOM.csv](docs/BOM.csv) ([reading notes](docs/HARDWARE.md#reading-the-bom)) | Text copy of the original workbook's populated rows | Browse and search the BOM on GitHub; original values are preserved |
 | [Norns Shield Pro Gerber.zip](Gerber/Norns%20Shield%20Pro%20Gerber.zip) | Four copper layers, masks, silkscreens, outline, drill files, and flying-probe data | PCB manufacturing export; board ordering parameters are not fully documented |
 | [Schematic20250606.pdf](Schematic/Schematic20250606.pdf) | One-sheet schematic with power, main function, controls, ports, and OLED sections | Explore the published circuit and signal names |
 | [20250523.ai](Top%20cover/20250523.ai) | Illustrator panel drawing, with a PDF-compatible preview | Inspect the panel outline and cutouts |
@@ -49,6 +49,10 @@ The supplied BOM lists a Raspberry Pi 4B with 1 GB RAM, a 32 GB microSD card, a 
 | Ports | Audio connectors and TX/RX-related circuitry, including an optocoupler. Cable wiring and external connector conventions still need documentation. |
 
 See the [hardware guide](docs/HARDWARE.md) for export dates, enclosure dimensions, manufacturing-file contents, and the information still needed for a reproducible build.
+
+## System image
+
+Ready-to-flash SD card images and flashing instructions are in [Norns-Shield-Pro-Image](https://github.com/FreepoetOfficial/Norns-Shield-Pro-Image).
 
 ## Start here
 

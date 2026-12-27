@@ -52,6 +52,21 @@ The sheet groups the design into `Power`, `Main Function`, `Button & Switch`, `P
 
 Electronics occupy rows 2–71; display, hardware, and accessory items occupy rows 72–80. Use worksheet row numbers when referring to a specific entry. Confirm part specifications and population choices for the circuit revision you intend to build.
 
+### Reading the BOM
+
+The BOM designators were compared with the component list in the Gerber archive's `FlyingProbeTesting.json`: every reference in one appears in the other. Some entries look like mistakes but match the board:
+
+| Entry | Explanation |
+| --- | --- |
+| `C144` listed three times (100nF, C0603) | Three separate capacitors on the board carry the designator `C144`. Fit all three. |
+| `R94` listed twice (10Ω, R0603) | Two separate resistors on the board carry the designator `R94`. Fit both. |
+| `U14` listed with the 590Ω resistors | It is a two-pad 0603 part on the board despite its `U` designator. |
+| `U21` listed as 1uH | It is an inductor despite its `U` designator. |
+| Item numbers 71 and 72 each used twice | Numbering slip in the workbook. Use worksheet row numbers instead. |
+| `C121` marked `NC` | Not connected: leave unpopulated. |
+
+This is a comparison of the published files, not a check of an assembled board.
+
 ## Mechanical files
 
 Freepoet independently designed the four STL models and the AI panel drawing. These files and their mechanical previews use the [MIT license](../LICENSES/MIT.txt).
