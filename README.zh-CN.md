@@ -28,7 +28,7 @@ FREEPOET 官方商店有售：
 | 文件 | 内容与用途 |
 | --- | --- |
 | [BOM.xlsx](BOM.xlsx) | 原始物料清单，用于查看电子元件、结构件及配件的规格和数量 |
-| [BOM.csv](docs/BOM.csv) | 便于 GitHub 在线浏览和搜索的文本副本，保留原表的值，包括尚未修正的条目 |
+| [BOM.csv](docs/BOM.csv) | 便于 GitHub 在线浏览和搜索的文本副本，保留原表的值；重复位号等特殊条目见[阅读说明](docs/HARDWARE.md#reading-the-bom) |
 | [Gerber 压缩包](Gerber/Norns%20Shield%20Pro%20Gerber.zip) | 四层铜层、阻焊、钢网、丝印、板框、钻孔及飞针测试数据 |
 | [原理图 PDF](Schematic/Schematic20250606.pdf) | 单页原理图，包括电源、主功能、按键/编码器、接口和 OLED；输入图注已翻译为英文 |
 | [面板 AI 文件](Top%20cover/20250523.ai) | 面板轮廓及开孔图，带有兼容 PDF 的预览内容 |
@@ -45,6 +45,10 @@ FREEPOET 官方商店有售：
 - **显示：** OLED 接口、30 位连接器及相关电源电路。
 - **供电：** USB-C 输入、18650 电池座及充电/转换电路。电芯要求、电流上限和续航尚未记录。
 - **接口：** 音频连接器及带光耦的 TX/RX 相关电路。外接线材接法和接口约定仍需补充。
+
+## 系统镜像
+
+可直接刷写的 SD 卡镜像及刷机说明见 [Norns-Shield-Pro-Image](https://github.com/FreepoetOfficial/Norns-Shield-Pro-Image)。
 
 ## 如何使用这套资料
 
